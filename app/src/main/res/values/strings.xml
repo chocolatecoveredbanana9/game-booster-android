@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GAME BOOSTER</string>
+    <string name="hud_notification_channel_name">Floating Gaming HUD</string>
+    <string name="hud_notification_channel_desc">Keeps the floating gaming telemetry overlay active while playing.</string>
+    <string name="monitoring_notification_channel_name">Active Performance Monitor</string>
+    <string name="monitoring_notification_channel_desc">Displays live session telemetry and active gaming profile.</string>
+    <string name="unavailable_on_device">UNAVAILABLE ON THIS DEVICE</string>
+</resources>
